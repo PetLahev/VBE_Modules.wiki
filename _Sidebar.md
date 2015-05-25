@@ -1,5 +1,5 @@
 * [Home](https://github.com/PetLahev/VBE_Modules/wiki)
 * [Installation & Building](https://github.com/PetLahev/VBE_Modules/wiki/Installation-&-Settings)
 * Features
-*    Import
-*     Export
+* [Import](https://github.com/PetLahev/VBE_Modules/wiki/Import-components)
+* Export

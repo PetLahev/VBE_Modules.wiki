@@ -4,11 +4,12 @@ Clicking on **Import** will bring a new form where you can specify from where yo
 If you haven't imported/exported any component yet, you will have to specify from where you want to import components. Clicking on **Browse…** button will bring up a standard folder pick up dialog, choose a folder and hit OK. CM will **validate** your selection and if it contains at least one valid VBA component (_extension is equal *.cls, *.bas_) the name of **the active project** will be saved together with your chosen path to the settings file so next time when you open the same project, the path will be predefined for you.
 
 ###VBA Project name
-    The name of your VBA project plays crucial role for the CM add-in, the name of 
-    the project is saved along with the selected path. Therefore if you do not name
-    your project and you always use the default VBAProject name, you will have to
-    browse for correct folder again again. I highly recommend you to name your project
-    for everything else than test project.
+    The name of your VBA project plays crucial role for the CM add-in, 
+    the name of the project is saved along with the selected path. 
+    Therefore if you do not name your project and you always use the 
+    default VBAProject name, you will have to browse for correct folder
+    again again. I highly recommend you to name your project for everything
+    else than test project.
 
 All the valid components are loaded to the form and you can check/uncheck those you want to import to the active project. Note the selection panel on the top left hand side which make your selection easier. The _Selection Panel_ works as a switcher. One click will check all appropriate components, the second one will uncheck all of them.
 
